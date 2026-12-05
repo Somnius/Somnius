@@ -314,11 +314,11 @@ The long version, with links to each chapter: **[lefteros.com/en/about](https://
 ## Latest on lefteros.com
 
 <!-- POSTS:START -->
+- [Dual Battery: every battery on the Omarchy bar](https://lefteros.com/en/blog/dual-battery-omarchy/) · <sub>5 Dec 2026</sub>
 - [Omarchy Mobile in December: charging to 100 % without the heat, and a lot merged](https://lefteros.com/en/blog/omarchy-mobile-december-update/) · <sub>3 Dec 2026</sub>
 - [USB2SHELL: a crafted USB device can get root on Linux](https://lefteros.com/en/blog/usb2shell/) · <sub>2 Dec 2026</sub>
 - [Four ksmbd bugs, none of them critical, chained into a takeover, Adronite says](https://lefteros.com/en/blog/ksmbd-vulnerability-chain/) · <sub>1 Dec 2026</sub>
 - [Two more on CISA's exploited list, and why your asset inventory decides what you patch first](https://lefteros.com/en/blog/cisa-kev-hfs-typo3-asset-inventory/) · <sub>30 Nov 2026</sub>
-- [WP Rocket under active attack: when a caching plugin becomes a way into the server](https://lefteros.com/en/blog/wp-rocket-cve-2026-125812/) · <sub>27 Nov 2026</sub>
 <!-- POSTS:END -->
 
 <sub>The list updates itself every day from the [lefteros.com feed](https://lefteros.com/en/rss.xml). **[All posts →](https://lefteros.com/en/blog/)**</sub>
