@@ -314,11 +314,11 @@ The long version, with links to each chapter: **[lefteros.com/en/about](https://
 ## Latest on lefteros.com
 
 <!-- POSTS:START -->
+- [The job "ended" five times](https://lefteros.com/en/blog/tools-change-judgment-stays/) · <sub>14 Dec 2026</sub>
 - [My first patch to the Linux kernel lists: an NFC driver that kept an error it never had](https://lefteros.com/en/blog/nxp-nci-cold-irq-kernel-patch/) · <sub>13 Dec 2026</sub>
 - [Exchange zero-day in OWA: a crafted email can read your mailbox, and there's no patch yet](https://lefteros.com/en/blog/exchange-owa-zero-day-cve-2026-145693/) · <sub>8 Dec 2026</sub>
 - [Dual Battery: every battery on the Omarchy bar](https://lefteros.com/en/blog/dual-battery-omarchy/) · <sub>5 Dec 2026</sub>
 - [Omarchy Mobile in December: charging to 100 % without the heat, and a lot merged](https://lefteros.com/en/blog/omarchy-mobile-december-update/) · <sub>3 Dec 2026</sub>
-- [USB2SHELL: a crafted USB device can get root on Linux](https://lefteros.com/en/blog/usb2shell/) · <sub>2 Dec 2026</sub>
 <!-- POSTS:END -->
 
 <sub>The list updates itself every day from the [lefteros.com feed](https://lefteros.com/en/rss.xml). **[All posts →](https://lefteros.com/en/blog/)**</sub>
