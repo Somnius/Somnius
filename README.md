@@ -314,11 +314,11 @@ The long version, with links to each chapter: **[lefteros.com/en/about](https://
 ## Latest on lefteros.com
 
 <!-- POSTS:START -->
+- [A root backdoor sat in Debian's anacron for a year, and Ubuntu 26.10 shipped with it](https://lefteros.com/en/blog/anacron-backdoor-cve-2026-159651/) · <sub>25 Dec 2026</sub>
 - [ShadowRealms AI 0.32 to 0.34: no more Docker, no more Ollama](https://lefteros.com/en/blog/shadowrealms-ai-0-34/) · <sub>20 Dec 2026</sub>
 - [Strata on an RTX 4080 SUPER: a local coding model at over 200 tokens/s that passed 47 of 48 test runs](https://lefteros.com/en/blog/strata-local-llm-rtx-4080-super/) · <sub>19 Dec 2026</sub>
 - [Omarchy Mobile, a month after the call to arms: USB-C, GNSS, the modem, and a phone that won't sleep](https://lefteros.com/en/blog/omarchy-mobile-month-after-call-to-arms/) · <sub>17 Dec 2026</sub>
 - [The job "ended" five times](https://lefteros.com/en/blog/tools-change-judgment-stays/) · <sub>14 Dec 2026</sub>
-- [My first patch to the Linux kernel lists: an NFC driver that kept an error it never had](https://lefteros.com/en/blog/nxp-nci-cold-irq-kernel-patch/) · <sub>13 Dec 2026</sub>
 <!-- POSTS:END -->
 
 <sub>The list updates itself every day from the [lefteros.com feed](https://lefteros.com/en/rss.xml). **[All posts →](https://lefteros.com/en/blog/)**</sub>
