@@ -314,11 +314,11 @@ The long version, with links to each chapter: **[lefteros.com/en/about](https://
 ## Latest on lefteros.com
 
 <!-- POSTS:START -->
+- [548 Linux kernel CVEs in one day, and a 14-year-old TUN bug](https://lefteros.com/en/blog/linux-kernel-548-cves-tun-uaf/) · <sub>27 Dec 2026</sub>
+- [oc-local-opencode 0.4.1: live /oc menu, 7 tools, and REA with its own Node.js](https://lefteros.com/en/blog/oc-local-opencode-0-4-1/) · <sub>27 Dec 2026</sub>
 - [An old Android TV box that now runs Arch Linux](https://lefteros.com/en/blog/venz-v10-arch-linux/) · <sub>26 Dec 2026</sub>
 - [Dirty Wrap: any local user becomes root on Linux, and Ubuntu still has no fix out](https://lefteros.com/en/blog/dirty-wrap-cve-2026-145930/) · <sub>26 Dec 2026</sub>
 - [A root backdoor sat in Debian's anacron for a year, and Ubuntu 26.10 shipped with it](https://lefteros.com/en/blog/anacron-backdoor-cve-2026-159651/) · <sub>25 Dec 2026</sub>
-- [ShadowRealms AI 0.32 to 0.34: no more Docker, no more Ollama](https://lefteros.com/en/blog/shadowrealms-ai-0-34/) · <sub>20 Dec 2026</sub>
-- [Strata on an RTX 4080 SUPER: a local coding model at over 200 tokens/s that passed 47 of 48 test runs](https://lefteros.com/en/blog/strata-local-llm-rtx-4080-super/) · <sub>19 Dec 2026</sub>
 <!-- POSTS:END -->
 
 <sub>The list updates itself every day from the [lefteros.com feed](https://lefteros.com/en/rss.xml). **[All posts →](https://lefteros.com/en/blog/)**</sub>
