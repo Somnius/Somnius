@@ -314,11 +314,11 @@ The long version, with links to each chapter: **[lefteros.com/en/about](https://
 ## Latest on lefteros.com
 
 <!-- POSTS:START -->
+- [Remote support software: the legitimate backdoor in your IT infrastructure](https://lefteros.com/en/blog/remote-support-legitimate-backdoor/) · <sub>2 Jan 2027</sub>
 - [548 Linux kernel CVEs in one day, and a 14-year-old TUN bug](https://lefteros.com/en/blog/linux-kernel-548-cves-tun-uaf/) · <sub>27 Dec 2026</sub>
 - [oc-local-opencode 0.4.1: live /oc menu, 7 tools, and REA with its own Node.js](https://lefteros.com/en/blog/oc-local-opencode-0-4-1/) · <sub>27 Dec 2026</sub>
 - [An old Android TV box that now runs Arch Linux](https://lefteros.com/en/blog/venz-v10-arch-linux/) · <sub>26 Dec 2026</sub>
-- [Dirty Wrap: any local user becomes root on Linux, and Ubuntu still has no fix out](https://lefteros.com/en/blog/dirty-wrap-cve-2026-145930/) · <sub>26 Dec 2026</sub>
-- [A root backdoor sat in Debian's anacron for a year, and Ubuntu 26.10 shipped with it](https://lefteros.com/en/blog/anacron-backdoor-cve-2026-159651/) · <sub>25 Dec 2026</sub>
+- [Dirty Wrap: any local user becomes root on Linux, and Ubuntu's LTS versions still wait for the fix](https://lefteros.com/en/blog/dirty-wrap-cve-2026-145930/) · <sub>26 Dec 2026</sub>
 <!-- POSTS:END -->
 
 <sub>The list updates itself every day from the [lefteros.com feed](https://lefteros.com/en/rss.xml). **[All posts →](https://lefteros.com/en/blog/)**</sub>
